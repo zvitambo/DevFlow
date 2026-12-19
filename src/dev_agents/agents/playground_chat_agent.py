@@ -20,7 +20,7 @@ else:
 
 # MongoDB Configuration
 # For Docker Compose setup with authentication
-MONGODB_URI = ''
+MONGODB_URI = 'mongodb://admin:admin@mongodb:27017/?authSource=admin'
 MONGODB_DB = os.getenv('MONGODB_DB', 'numeric_agent_db')
 
 def initialise_db():

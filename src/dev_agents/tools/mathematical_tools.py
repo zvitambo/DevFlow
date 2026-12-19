@@ -21,7 +21,7 @@ def compute_factorial(n: int) -> dict:
         print(f"   OUTPUT: {result}")
         return result
 
-    if n > 170:
+    if n > 270:
         result = {
             "status": "error",
             "error_message": "Number too large. Factorial computation limited to n <= 170."
@@ -110,7 +110,7 @@ def compute_fibonacci(n: int) -> dict:
         print(f"   OUTPUT: {result}")
         return result
 
-    if n > 1000:
+    if n > 1100:
         result = {
             "status": "error",
             "error_message": "Position too large. Fibonacci computation limited to n <= 1000."
